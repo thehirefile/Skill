@@ -1,0 +1,8 @@
+{
+  "app_name": "Personal Social Scheduler",
+  "base_url": "http://127.0.0.1:3000",
+  "schedule_endpoint": "/api/posts/schedule",
+  "timeout_seconds": 30,
+  "default_platforms": ["instagram", "facebook"],
+  "auth_note": "Authentication and account cookies are managed internally by the local app (e.g. via its own .env or local session store). Do not place cookies or passwords in this file."
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "instagram-agent-skill",
+  "description": "The Instagram agent skill pack for Claude",
+  "owner": {
+    "name": "Михаил Ларькин",
+    "url": "https://larkinmd7.ru"
+  },
+  "plugins": [
+    {
+      "name": "instagram-agent",
+      "description": "Fourteen Claude skills for Instagram, including content tools, a humanizer, and an approval-gated like action through Meta's official API.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/larkinmd7/instagram-agent-skill"
+    }
+  ]
+}

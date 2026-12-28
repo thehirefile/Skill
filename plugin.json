@@ -1,0 +1,13 @@
+{
+  "name": "instagram-agent",
+  "description": "Fourteen Claude skills that help run an Instagram account: Reels, research, captions, carousels, stories, profile scoring, planning, comments, replies, DMs, repurposing, audits, a humanizer, and a confirmation-gated like action through Meta's official API.",
+  "version": "1.1.0",
+  "author": {
+    "name": "Михаил Ларькин",
+    "url": "https://larkinmd7.ru"
+  },
+  "homepage": "https://github.com/larkinmd7/instagram-agent-skill",
+  "repository": "https://github.com/larkinmd7/instagram-agent-skill",
+  "license": "MIT",
+  "keywords": ["instagram", "reels", "content", "writing", "humanizer", "social", "marketing"]
+}
